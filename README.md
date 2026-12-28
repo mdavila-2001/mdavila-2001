@@ -1,98 +1,25 @@
-# 👋 Hi, I'm Marcelo Dávila
+# 💫 About Me:
+# 👋 Hi, I'm Marcelo Dávila<br><br>**Software Engineer** from Santa Cruz, Bolivia. I build mobile and web apps, and the APIs behind them.<br><br>I currently work as a software developer helping customers overseas developing solutions and helping them in Google Cloud deployments.<br><br>Before that, I spent a year and a half as a QA Engineer and Full Stack Developer, shipping and testing features for Condaty's iOS and Android apps. That's why I test what I build.<br><br>- 📱 **Mobile:** React Native, Flutter and native Android with Kotlin<br>- 🌐 **Web:** React, Next.js and Angular<br>- ⚙️ **Backend:** Python and Node.js APIs<br>- 🏆 **Latest:** 2nd place in Bolivia at the Dev3pack Global Hackathon (Nov 2026) with [NeX_GEn](https://nex-gen-governance-credentials.netlify.app/), now accepted into The Bridge Accelerator<br>- 🎓 **Studying:** B.Sc. in Systems Engineering at Universidad NUR<br>- 💬 **Languages:** Spanish (native), English (advanced), Guaraní (intermediate) and Italian (basic)<br><br>📫 Open to freelance projects and job opportunities, remote or in Santa Cruz: [see my portfolio](https://mdavila-2001.github.io/davilabs-portfolio/)
 
-**Software Engineer** from Santa Cruz, Bolivia. I build mobile and web apps, and the APIs behind them.
 
-## 💫 About Me
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dannymdb01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/marcelo-d%C3%A1vila) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dmarcelo201@gmail.com) 
 
-I currently build Python/FastAPI integrations for Pricer AB (Sweden) at Components Optimal 4. I come from QA and full stack development, so I test what I build.
+# 💻 Tech Stack:
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mdavila-2001&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=mdavila-2001&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdavila-2001&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-🏆 2nd place in Bolivia at the Dev3pack Global Hackathon 2026
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=mdavila-2001&theme=default&no-frame=false&no-bg=false&margin-w=4)
 
-📫 Open to new projects and freelance work
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-## 🌐 Let's Connect
+  ## 💰 You can help me by Donating
+  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/mdavilab) 
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4f497f?style=for-the-badge&logo=githubpages&logoColor=white)](https://mdavila-2001.github.io/davilabs-portfolio/en/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4f497f?style=for-the-badge)](https://www.linkedin.com/in/marcelo-d%C3%A1vila)
-[![Email](https://img.shields.io/badge/Email-4f497f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmarcelo201@gmail.com)
-
-## 🚀 Featured Projects
-
-- **[IyakuSoft](https://app-iyakusoft-dev.netlify.app):** farm marketplace with a mobile app, a web portal and an API, backed by 1,380+ automated tests. *React Native, React, Express*
-- **[NeX_GEn](https://nex-gen-governance-credentials.netlify.app/):** public credentials verified on-chain without exposing personal data. 2nd place in Bolivia at Dev3pack. *Next.js, Solana, Rust*
-- **[CambaTech](https://cambatech.onrender.com):** crop planning with NASA satellite data, built for the NASA Space Apps Challenge. *React, FastAPI, Leaflet*
-- **[Lumiere](https://github.com/mdavila-2001/lumiere_web):** cinema booking with a live seat map. *React, NestJS, PostgreSQL*
-
-[See all projects](https://mdavila-2001.github.io/davilabs-portfolio/en/projects/) · [See my design work](https://mdavila-2001.github.io/davilabs-portfolio/en/design/)
-
-## 💻 Tech Stack
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1b1b1b?style=for-the-badge&logo=typescript&logoColor=c7bffe)
-![JavaScript](https://img.shields.io/badge/JavaScript-1b1b1b?style=for-the-badge&logo=javascript&logoColor=c7bffe)
-![Python](https://img.shields.io/badge/Python-1b1b1b?style=for-the-badge&logo=python&logoColor=c7bffe)
-![Dart](https://img.shields.io/badge/Dart-1b1b1b?style=for-the-badge&logo=dart&logoColor=c7bffe)
-![Kotlin](https://img.shields.io/badge/Kotlin-1b1b1b?style=for-the-badge&logo=kotlin&logoColor=c7bffe)
-![C#](https://img.shields.io/badge/C%23-1b1b1b?style=for-the-badge)
-![Rust](https://img.shields.io/badge/Rust-1b1b1b?style=for-the-badge&logo=rust&logoColor=c7bffe)
-
-**Mobile**
-
-![React Native](https://img.shields.io/badge/React%20Native-1b1b1b?style=for-the-badge&logo=react&logoColor=c7bffe)
-![Expo](https://img.shields.io/badge/Expo-1b1b1b?style=for-the-badge&logo=expo&logoColor=c7bffe)
-![Flutter](https://img.shields.io/badge/Flutter-1b1b1b?style=for-the-badge&logo=flutter&logoColor=c7bffe)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1b1b1b?style=for-the-badge&logo=jetpackcompose&logoColor=c7bffe)
-![Firebase](https://img.shields.io/badge/Firebase-1b1b1b?style=for-the-badge&logo=firebase&logoColor=c7bffe)
-
-**Web**
-
-![React](https://img.shields.io/badge/React-1b1b1b?style=for-the-badge&logo=react&logoColor=c7bffe)
-![Next.js](https://img.shields.io/badge/Next.js-1b1b1b?style=for-the-badge&logo=nextdotjs&logoColor=c7bffe)
-![Angular](https://img.shields.io/badge/Angular-1b1b1b?style=for-the-badge&logo=angular&logoColor=c7bffe)
-![Astro](https://img.shields.io/badge/Astro-1b1b1b?style=for-the-badge&logo=astro&logoColor=c7bffe)
-![Three.js](https://img.shields.io/badge/Three.js-1b1b1b?style=for-the-badge&logo=threedotjs&logoColor=c7bffe)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1b1b1b?style=for-the-badge&logo=tailwindcss&logoColor=c7bffe)
-![Sass](https://img.shields.io/badge/Sass-1b1b1b?style=for-the-badge&logo=sass&logoColor=c7bffe)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-1b1b1b?style=for-the-badge&logo=fastapi&logoColor=c7bffe)
-![Node.js](https://img.shields.io/badge/Node.js-1b1b1b?style=for-the-badge&logo=nodedotjs&logoColor=c7bffe)
-![Express](https://img.shields.io/badge/Express-1b1b1b?style=for-the-badge&logo=express&logoColor=c7bffe)
-![NestJS](https://img.shields.io/badge/NestJS-1b1b1b?style=for-the-badge&logo=nestjs&logoColor=c7bffe)
-![.NET](https://img.shields.io/badge/.NET-1b1b1b?style=for-the-badge&logo=dotnet&logoColor=c7bffe)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1b1b1b?style=for-the-badge&logo=springboot&logoColor=c7bffe)
-![Laravel](https://img.shields.io/badge/Laravel-1b1b1b?style=for-the-badge&logo=laravel&logoColor=c7bffe)
-
-**Testing**
-
-![PyTest](https://img.shields.io/badge/PyTest-1b1b1b?style=for-the-badge&logo=pytest&logoColor=c7bffe)
-![Selenium](https://img.shields.io/badge/Selenium-1b1b1b?style=for-the-badge&logo=selenium&logoColor=c7bffe)
-![Cypress](https://img.shields.io/badge/Cypress-1b1b1b?style=for-the-badge&logo=cypress&logoColor=c7bffe)
-![Playwright](https://img.shields.io/badge/Playwright-1b1b1b?style=for-the-badge)
-![Vitest](https://img.shields.io/badge/Vitest-1b1b1b?style=for-the-badge&logo=vitest&logoColor=c7bffe)
-![Jest](https://img.shields.io/badge/Jest-1b1b1b?style=for-the-badge&logo=jest&logoColor=c7bffe)
-![Postman](https://img.shields.io/badge/Postman-1b1b1b?style=for-the-badge&logo=postman&logoColor=c7bffe)
-![JMeter](https://img.shields.io/badge/JMeter-1b1b1b?style=for-the-badge&logo=apachejmeter&logoColor=c7bffe)
-
-**Cloud & Data**
-
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1b1b1b?style=for-the-badge&logo=googlecloud&logoColor=c7bffe)
-![Docker](https://img.shields.io/badge/Docker-1b1b1b?style=for-the-badge&logo=docker&logoColor=c7bffe)
-![Jenkins](https://img.shields.io/badge/Jenkins-1b1b1b?style=for-the-badge&logo=jenkins&logoColor=c7bffe)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1b1b1b?style=for-the-badge&logo=githubactions&logoColor=c7bffe)
-![Git](https://img.shields.io/badge/Git-1b1b1b?style=for-the-badge&logo=git&logoColor=c7bffe)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1b1b1b?style=for-the-badge&logo=postgresql&logoColor=c7bffe)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-1b1b1b?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-1b1b1b?style=for-the-badge&logo=mysql&logoColor=c7bffe)
-![MongoDB](https://img.shields.io/badge/MongoDB-1b1b1b?style=for-the-badge&logo=mongodb&logoColor=c7bffe)
-![Redis](https://img.shields.io/badge/Redis-1b1b1b?style=for-the-badge&logo=redis&logoColor=c7bffe)
-![Supabase](https://img.shields.io/badge/Supabase-1b1b1b?style=for-the-badge&logo=supabase&logoColor=c7bffe)
-
-**Design**
-
-![Photoshop](https://img.shields.io/badge/Photoshop-1b1b1b?style=for-the-badge)
-![Illustrator](https://img.shields.io/badge/Illustrator-1b1b1b?style=for-the-badge)
-![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-1b1b1b?style=for-the-badge)
-![After Effects](https://img.shields.io/badge/After%20Effects-1b1b1b?style=for-the-badge)
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
